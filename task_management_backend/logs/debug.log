@@ -1,0 +1,875 @@
+INFO 2026-04-07 11:17:42,173 autoreload 1640 14508 Watching for file changes with StatReloader
+WARNING 2026-04-07 11:17:46,444 log 1640 13768 Not Found: /
+WARNING 2026-04-07 11:17:46,447 basehttp 1640 13768 "GET / HTTP/1.1" 404 2675
+WARNING 2026-04-07 11:17:46,998 log 1640 13768 Not Found: /favicon.ico
+WARNING 2026-04-07 11:17:46,999 basehttp 1640 13768 "GET /favicon.ico HTTP/1.1" 404 2726
+WARNING 2026-04-07 11:17:56,565 log 1640 13768 Not Found: /docs/
+WARNING 2026-04-07 11:17:56,566 basehttp 1640 13768 "GET /docs/ HTTP/1.1" 404 2708
+WARNING 2026-04-07 11:18:23,720 log 1640 13768 Unauthorized: /api/v1/
+WARNING 2026-04-07 11:18:23,721 basehttp 1640 13768 "GET /api/v1/ HTTP/1.1" 401 5057
+INFO 2026-04-07 11:18:23,939 basehttp 1640 18044 "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+INFO 2026-04-07 11:18:23,948 basehttp 1640 18232 "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+INFO 2026-04-07 11:18:23,956 basehttp 1640 6692 "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3385
+INFO 2026-04-07 11:18:23,959 basehttp 1640 13768 "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+INFO 2026-04-07 11:18:23,976 basehttp 1640 18044 "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1719
+INFO 2026-04-07 11:18:24,002 basehttp 1640 18044 "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+INFO 2026-04-07 11:18:24,008 basehttp 1640 7488 "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3597
+INFO 2026-04-07 11:18:24,024 basehttp 1640 13768 "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+INFO 2026-04-07 11:18:24,036 basehttp 1640 6692 "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+INFO 2026-04-07 11:18:24,040 basehttp 1640 18232 "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+INFO 2026-04-07 11:18:24,101 basehttp 1640 17596 "GET /static/rest_framework/js/jquery-3.5.1.min.js HTTP/1.1" 200 89476
+WARNING 2026-04-07 11:18:31,760 log 1640 17596 Not Found: /api/
+WARNING 2026-04-07 11:18:31,760 basehttp 1640 17596 "GET /api/ HTTP/1.1" 404 2705
+WARNING 2026-04-07 11:18:42,995 log 1640 17596 Not Found: /api/helth/
+WARNING 2026-04-07 11:18:42,996 basehttp 1640 17596 "GET /api/helth/ HTTP/1.1" 404 2723
+WARNING 2026-04-07 11:18:54,983 log 1640 17596 Unauthorized: /api/health/
+WARNING 2026-04-07 11:18:54,984 basehttp 1640 17596 "GET /api/health/ HTTP/1.1" 401 5101
+INFO 2026-04-07 11:18:55,018 basehttp 1640 18232 "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 304 0
+INFO 2026-04-07 11:18:55,021 basehttp 1640 18044 "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 304 0
+INFO 2026-04-07 11:18:55,021 basehttp 1640 13768 "GET /static/rest_framework/css/default.css HTTP/1.1" 304 0
+INFO 2026-04-07 11:18:55,022 basehttp 1640 6692 "GET /static/rest_framework/css/prettify.css HTTP/1.1" 304 0
+INFO 2026-04-07 11:18:55,022 basehttp 1640 17596 "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 304 0
+INFO 2026-04-07 11:18:55,023 basehttp 1640 7488 "GET /static/rest_framework/js/jquery-3.5.1.min.js HTTP/1.1" 304 0
+INFO 2026-04-07 11:18:55,025 basehttp 1640 18232 "GET /static/rest_framework/js/csrf.js HTTP/1.1" 304 0
+INFO 2026-04-07 11:18:55,029 basehttp 1640 18044 "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 304 0
+INFO 2026-04-07 11:18:55,030 basehttp 1640 13768 "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 304 0
+INFO 2026-04-07 11:18:55,031 basehttp 1640 6692 "GET /static/rest_framework/js/default.js HTTP/1.1" 304 0
+WARNING 2026-04-07 11:34:27,284 log 1640 22328 Not Found: /
+WARNING 2026-04-07 11:34:27,291 basehttp 1640 22328 "GET / HTTP/1.1" 404 2675
+INFO 2026-04-07 11:34:27,326 basehttp 1640 22328 - Broken pipe from ('127.0.0.1', 51280)
+INFO 2026-04-07 11:37:07,240 basehttp 1640 18804 "OPTIONS /api/v1/auth/register/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:37:07,915 views 1640 18804 New user registered: albertthomas
+INFO 2026-04-07 11:37:07,955 basehttp 1640 18804 "POST /api/v1/auth/register/ HTTP/1.1" 201 277
+INFO 2026-04-07 11:37:35,534 basehttp 1640 18804 "OPTIONS /api/v1/token/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:37:36,103 basehttp 1640 18804 "POST /api/v1/token/ HTTP/1.1" 200 489
+INFO 2026-04-07 11:37:36,107 basehttp 1640 18804 "OPTIONS /api/v1/users/me/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:37:36,112 basehttp 1640 18804 "GET /api/v1/users/me/ HTTP/1.1" 200 227
+INFO 2026-04-07 11:37:36,277 basehttp 1640 18804 "OPTIONS /api/v1/tasks/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:37:36,279 basehttp 1640 22956 "OPTIONS /api/v1/tasks/summary/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:37:36,283 basehttp 1640 18804 "OPTIONS /api/v1/tasks/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:37:36,295 basehttp 1640 22956 "GET /api/v1/users/me/ HTTP/1.1" 200 227
+INFO 2026-04-07 11:37:36,315 basehttp 1640 18804 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2026-04-07 11:37:36,324 basehttp 1640 22956 "GET /api/v1/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:37:36,345 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2026-04-07 11:37:36,348 basehttp 1640 18804 "GET /api/v1/users/me/ HTTP/1.1" 200 227
+INFO 2026-04-07 11:37:36,359 basehttp 1640 22956 "GET /api/v1/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:37:51,292 basehttp 1640 18804 "OPTIONS /api/v1/tasks/?status=completed HTTP/1.1" 200 0
+INFO 2026-04-07 11:37:51,303 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2026-04-07 11:37:51,314 basehttp 1640 18804 "GET /api/v1/tasks/?status=completed HTTP/1.1" 200 52
+INFO 2026-04-07 11:37:51,318 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2026-04-07 11:37:52,665 basehttp 1640 22956 "OPTIONS /api/v1/tasks/?status=pending HTTP/1.1" 200 0
+INFO 2026-04-07 11:37:52,674 basehttp 1640 22956 "GET /api/v1/tasks/?status=pending HTTP/1.1" 200 52
+INFO 2026-04-07 11:37:54,206 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2026-04-07 11:37:54,224 basehttp 1640 18804 "GET /api/v1/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:37:54,240 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 52
+INFO 2026-04-07 11:37:54,249 basehttp 1640 18804 "GET /api/v1/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:39:17,154 views 1640 18804 Task created by user 2
+INFO 2026-04-07 11:39:17,157 basehttp 1640 18804 "POST /api/v1/tasks/ HTTP/1.1" 201 298
+INFO 2026-04-07 11:39:23,587 basehttp 1640 18804 "GET /api/v1/tasks/?status=pending HTTP/1.1" 200 350
+INFO 2026-04-07 11:39:23,599 basehttp 1640 22956 "GET /api/v1/tasks/?status=completed HTTP/1.1" 200 52
+INFO 2026-04-07 11:39:23,599 basehttp 1640 18804 "GET /api/v1/tasks/?status=pending HTTP/1.1" 200 350
+INFO 2026-04-07 11:39:24,915 basehttp 1640 22956 "GET /api/v1/tasks/?status=pending HTTP/1.1" 200 350
+INFO 2026-04-07 11:39:42,056 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 350
+INFO 2026-04-07 11:39:44,627 basehttp 1640 22956 "GET /api/v1/tasks/?status=pending HTTP/1.1" 200 350
+INFO 2026-04-07 11:39:58,833 basehttp 1640 22956 "OPTIONS /api/v1/tasks/1/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:39:58,853 views 1640 22956 Task 1 updated by user 2
+INFO 2026-04-07 11:39:58,856 basehttp 1640 22956 "PATCH /api/v1/tasks/1/ HTTP/1.1" 200 300
+INFO 2026-04-07 11:40:02,091 basehttp 1640 22956 "GET /api/v1/tasks/?status=completed HTTP/1.1" 200 352
+INFO 2026-04-07 11:40:04,609 basehttp 1640 22956 "GET /api/v1/tasks/?status=pending HTTP/1.1" 200 52
+INFO 2026-04-07 11:40:06,676 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:40:25,672 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:40:25,672 basehttp 1640 18804 "GET /api/v1/tasks/?status=completed HTTP/1.1" 200 352
+INFO 2026-04-07 11:40:25,682 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:40:26,727 basehttp 1640 22956 "GET /api/v1/tasks/?status=pending HTTP/1.1" 200 52
+INFO 2026-04-07 11:40:33,675 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:40:36,665 basehttp 1640 18804 "GET /api/v1/users/me/ HTTP/1.1" 200 227
+INFO 2026-04-07 11:40:36,672 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:40:36,681 basehttp 1640 18804 "GET /api/v1/users/me/ HTTP/1.1" 200 227
+INFO 2026-04-07 11:40:36,690 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:40:38,714 basehttp 1640 22956 "GET /api/v1/tasks/?status=completed HTTP/1.1" 200 352
+INFO 2026-04-07 11:40:40,185 basehttp 1640 22956 "GET /api/v1/tasks/?status=pending HTTP/1.1" 200 52
+INFO 2026-04-07 11:40:41,587 basehttp 1640 22956 "GET /api/v1/tasks/?status=completed HTTP/1.1" 200 352
+INFO 2026-04-07 11:40:43,611 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:40:43,613 basehttp 1640 18804 "GET /api/v1/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:40:43,633 basehttp 1640 22956 "GET /api/v1/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:40:43,634 basehttp 1640 18804 "GET /api/v1/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:41:01,871 basehttp 1640 18804 "GET /api/v1/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:41:01,886 basehttp 1640 22956 "GET /api/v1/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:41:01,897 basehttp 1640 18804 "GET /api/v1/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:41:01,900 basehttp 1640 22956 "GET /api/v1/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:44:49,250 autoreload 1640 14508 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\task_management_backend\urls.py changed, reloading.
+INFO 2026-04-07 11:44:50,465 autoreload 23368 14352 Watching for file changes with StatReloader
+INFO 2026-04-07 11:44:54,294 autoreload 23368 14352 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\task_management_backend\urls.py changed, reloading.
+INFO 2026-04-07 11:44:55,113 autoreload 12820 9420 Watching for file changes with StatReloader
+INFO 2026-04-07 11:45:07,672 autoreload 12820 9420 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\task_management_backend\urls.py changed, reloading.
+INFO 2026-04-07 11:45:08,569 autoreload 12996 19852 Watching for file changes with StatReloader
+WARNING 2026-04-07 11:46:41,111 log 12996 15612 Not Found: /api/v1/token/
+WARNING 2026-04-07 11:46:41,114 basehttp 12996 15612 "POST /api/v1/token/ HTTP/1.1" 404 8495
+INFO 2026-04-07 11:47:22,336 autoreload 16504 11316 Watching for file changes with StatReloader
+WARNING 2026-04-07 11:47:52,863 log 16504 23380 Not Found: /api/v1/token/
+WARNING 2026-04-07 11:47:52,864 basehttp 16504 23380 "POST /api/v1/token/ HTTP/1.1" 404 8495
+INFO 2026-04-07 11:48:52,268 autoreload 23712 5904 Watching for file changes with StatReloader
+INFO 2026-04-07 11:49:08,682 basehttp 23712 2336 "OPTIONS /api/token/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:49:09,461 basehttp 23712 2336 "POST /api/token/ HTTP/1.1" 200 489
+WARNING 2026-04-07 11:49:09,494 log 23712 2336 Not Found: /api/v1/users/me/
+WARNING 2026-04-07 11:49:09,495 basehttp 23712 2336 "GET /api/v1/users/me/ HTTP/1.1" 404 8503
+WARNING 2026-04-07 11:49:20,740 log 23712 2336 Not Found: /api/v1/users/me/
+WARNING 2026-04-07 11:49:20,741 basehttp 23712 2336 "GET /api/v1/users/me/ HTTP/1.1" 404 8503
+WARNING 2026-04-07 11:49:20,750 log 23712 13796 Not Found: /api/v1/users/me/
+WARNING 2026-04-07 11:49:20,750 basehttp 23712 13796 "GET /api/v1/users/me/ HTTP/1.1" 404 8503
+INFO 2026-04-07 11:49:21,147 basehttp 23712 2336 "OPTIONS /api/tasks/summary/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:49:21,148 basehttp 23712 13796 "OPTIONS /api/tasks/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:49:21,151 basehttp 23712 2336 "OPTIONS /api/tasks/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:49:21,151 basehttp 23712 13796 "OPTIONS /api/tasks/summary/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:49:21,167 basehttp 23712 2336 "GET /api/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:49:21,178 basehttp 23712 2336 "GET /api/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:49:21,192 basehttp 23712 13796 "GET /api/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:49:21,204 basehttp 23712 13796 "GET /api/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:49:41,844 basehttp 23712 13796 "POST /api/token/ HTTP/1.1" 200 489
+WARNING 2026-04-07 11:49:41,854 log 23712 13796 Not Found: /api/v1/users/me/
+WARNING 2026-04-07 11:49:41,854 basehttp 23712 13796 "GET /api/v1/users/me/ HTTP/1.1" 404 8503
+INFO 2026-04-07 11:50:48,778 basehttp 23712 13796 "GET /api/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:50:48,779 basehttp 23712 2336 "GET /api/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:50:48,791 basehttp 23712 13796 "OPTIONS /api/users/me/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:50:48,798 basehttp 23712 2336 "OPTIONS /api/users/me/ HTTP/1.1" 200 0
+INFO 2026-04-07 11:50:48,819 basehttp 23712 13796 "GET /api/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:50:48,826 basehttp 23712 2336 "GET /api/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:50:48,841 basehttp 23712 13796 "GET /api/users/me/ HTTP/1.1" 200 227
+INFO 2026-04-07 11:50:48,853 basehttp 23712 13796 "GET /api/users/me/ HTTP/1.1" 200 227
+INFO 2026-04-07 11:53:03,936 basehttp 23712 2336 "GET /api/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:53:03,951 basehttp 23712 13796 "GET /api/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:53:03,956 basehttp 23712 2336 "GET /api/users/me/ HTTP/1.1" 200 227
+INFO 2026-04-07 11:53:03,964 basehttp 23712 13796 "GET /api/tasks/summary/ HTTP/1.1" 200 37
+INFO 2026-04-07 11:53:03,969 basehttp 23712 2336 "GET /api/tasks/ HTTP/1.1" 200 352
+INFO 2026-04-07 11:53:03,973 basehttp 23712 13796 "GET /api/users/me/ HTTP/1.1" 200 227
+INFO 2026-04-07 11:54:40,453 autoreload 23712 5904 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\task_management_backend\settings.py changed, reloading.
+INFO 2026-04-07 11:54:41,457 autoreload 10256 10244 Watching for file changes with StatReloader
+INFO 2026-04-07 12:03:42,506 autoreload 14308 21048 Watching for file changes with StatReloader
+INFO 2026-04-07 12:04:04,354 autoreload 23980 24044 Watching for file changes with StatReloader
+INFO 2026-04-07 12:04:43,610 autoreload 8900 1380 Watching for file changes with StatReloader
+INFO 2026-04-07 12:07:20,735 autoreload 8900 1380 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\_distutils_hack\__init__.py changed, reloading.
+INFO 2026-04-07 12:07:23,143 autoreload 6124 23952 Watching for file changes with StatReloader
+WARNING 2026-04-07 12:07:28,688 log 6124 20956 Not Found: /
+WARNING 2026-04-07 12:07:28,690 basehttp 6124 20956 "GET / HTTP/1.1" 404 2924
+INFO 2026-04-07 12:07:43,198 basehttp 6124 20956 "GET /api/docs/ HTTP/1.1" 200 2167
+INFO 2026-04-07 12:07:43,418 basehttp 6124 20956 "GET /static/drf-yasg/style.css HTTP/1.1" 200 1047
+INFO 2026-04-07 12:07:43,432 basehttp 6124 3856 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 200 145206
+INFO 2026-04-07 12:07:43,474 basehttp 6124 20956 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 200 14964
+INFO 2026-04-07 12:07:43,485 basehttp 6124 23892 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 200 2093
+INFO 2026-04-07 12:07:43,513 basehttp 6124 17036 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 200 1046583
+INFO 2026-04-07 12:07:43,540 basehttp 6124 9564 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 200 56904
+INFO 2026-04-07 12:07:43,687 basehttp 6124 21048 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 200 322863
+WARNING 2026-04-07 12:07:43,832 base 6124 21048 view's TaskViewSet raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2053, in get_prep_value
+    return int(value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\contrib\auth\models.py", line 437, in __int__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Cannot cast AnonymousUser to int. Are you trying to use it in place of User?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\views.py", line 31, in get_queryset
+    queryset = Task.objects.filter(user=user)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1436, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1454, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1461, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ~~~~~~~~~~~~~~~~~^
+        child,
+        ^^^^^^
+    ...<6 lines>...
+        summarize=summarize,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+               ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+        "Field '%s' expected a number but got %r." % (self.name, value),
+    ) from e
+TypeError: Field 'id' expected a number but got <django.contrib.auth.models.AnonymousUser object at 0x000001DF75471950>.
+INFO 2026-04-07 12:07:43,863 basehttp 6124 9564 "GET /static/drf-yasg/swagger-ui-dist/favicon-32x32.png HTTP/1.1" 200 628
+WARNING 2026-04-07 12:07:43,944 base 6124 21048 view's TaskViewSet raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2053, in get_prep_value
+    return int(value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\contrib\auth\models.py", line 437, in __int__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Cannot cast AnonymousUser to int. Are you trying to use it in place of User?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\views.py", line 31, in get_queryset
+    queryset = Task.objects.filter(user=user)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1436, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1454, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1461, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ~~~~~~~~~~~~~~~~~^
+        child,
+        ^^^^^^
+    ...<6 lines>...
+        summarize=summarize,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+               ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+        "Field '%s' expected a number but got %r." % (self.name, value),
+    ) from e
+TypeError: Field 'id' expected a number but got <django.contrib.auth.models.AnonymousUser object at 0x000001DF75471950>.
+WARNING 2026-04-07 12:07:43,948 base 6124 21048 view's TaskViewSet raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2053, in get_prep_value
+    return int(value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\contrib\auth\models.py", line 437, in __int__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Cannot cast AnonymousUser to int. Are you trying to use it in place of User?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\views.py", line 31, in get_queryset
+    queryset = Task.objects.filter(user=user)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1436, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1454, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1461, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ~~~~~~~~~~~~~~~~~^
+        child,
+        ^^^^^^
+    ...<6 lines>...
+        summarize=summarize,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+               ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+        "Field '%s' expected a number but got %r." % (self.name, value),
+    ) from e
+TypeError: Field 'id' expected a number but got <django.contrib.auth.models.AnonymousUser object at 0x000001DF75471950>.
+WARNING 2026-04-07 12:07:43,951 base 6124 21048 view's TaskViewSet raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2053, in get_prep_value
+    return int(value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\contrib\auth\models.py", line 437, in __int__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Cannot cast AnonymousUser to int. Are you trying to use it in place of User?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\views.py", line 31, in get_queryset
+    queryset = Task.objects.filter(user=user)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1436, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1454, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1461, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ~~~~~~~~~~~~~~~~~^
+        child,
+        ^^^^^^
+    ...<6 lines>...
+        summarize=summarize,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+               ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+        "Field '%s' expected a number but got %r." % (self.name, value),
+    ) from e
+TypeError: Field 'id' expected a number but got <django.contrib.auth.models.AnonymousUser object at 0x000001DF75471950>.
+WARNING 2026-04-07 12:07:43,958 base 6124 21048 view's TaskViewSet raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2053, in get_prep_value
+    return int(value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\contrib\auth\models.py", line 437, in __int__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Cannot cast AnonymousUser to int. Are you trying to use it in place of User?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\views.py", line 31, in get_queryset
+    queryset = Task.objects.filter(user=user)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1436, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1454, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1461, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ~~~~~~~~~~~~~~~~~^
+        child,
+        ^^^^^^
+    ...<6 lines>...
+        summarize=summarize,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+               ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+        "Field '%s' expected a number but got %r." % (self.name, value),
+    ) from e
+TypeError: Field 'id' expected a number but got <django.contrib.auth.models.AnonymousUser object at 0x000001DF75471950>.
+WARNING 2026-04-07 12:07:43,965 base 6124 21048 view's TaskViewSet raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2053, in get_prep_value
+    return int(value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\contrib\auth\models.py", line 437, in __int__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Cannot cast AnonymousUser to int. Are you trying to use it in place of User?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\views.py", line 31, in get_queryset
+    queryset = Task.objects.filter(user=user)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1436, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1454, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1461, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ~~~~~~~~~~~~~~~~~^
+        child,
+        ^^^^^^
+    ...<6 lines>...
+        summarize=summarize,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+               ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+        "Field '%s' expected a number but got %r." % (self.name, value),
+    ) from e
+TypeError: Field 'id' expected a number but got <django.contrib.auth.models.AnonymousUser object at 0x000001DF75471950>.
+INFO 2026-04-07 12:07:44,005 basehttp 6124 21048 "GET /api/docs/?format=openapi HTTP/1.1" 200 8144
+INFO 2026-04-07 12:10:32,662 autoreload 6124 23952 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\task_management_backend\urls.py changed, reloading.
+INFO 2026-04-07 12:10:34,020 autoreload 17304 9148 Watching for file changes with StatReloader
+INFO 2026-04-07 12:10:35,837 autoreload 17304 9148 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\task_management_backend\urls.py changed, reloading.
+INFO 2026-04-07 12:10:36,857 autoreload 3044 6688 Watching for file changes with StatReloader
+INFO 2026-04-07 12:10:40,846 autoreload 3044 6688 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\task_management_backend\urls.py changed, reloading.
+INFO 2026-04-07 12:10:41,912 autoreload 21092 13148 Watching for file changes with StatReloader
+INFO 2026-04-07 12:10:43,677 autoreload 21092 13148 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\task_management_backend\urls.py changed, reloading.
+INFO 2026-04-07 12:10:44,731 autoreload 6256 17656 Watching for file changes with StatReloader
+INFO 2026-04-07 12:10:47,544 autoreload 6256 17656 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\task_management_backend\urls.py changed, reloading.
+INFO 2026-04-07 12:10:48,794 autoreload 18088 19548 Watching for file changes with StatReloader
+INFO 2026-04-07 12:11:03,686 autoreload 18088 19548 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\urls.py changed, reloading.
+INFO 2026-04-07 12:11:04,716 autoreload 22224 5624 Watching for file changes with StatReloader
+INFO 2026-04-07 12:11:55,492 autoreload 22224 5624 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\task_management_backend\urls.py changed, reloading.
+INFO 2026-04-07 12:11:56,515 autoreload 17932 19144 Watching for file changes with StatReloader
+INFO 2026-04-07 12:12:01,936 basehttp 17932 14284 "GET /api/docs/ HTTP/1.1" 200 2167
+INFO 2026-04-07 12:12:01,950 basehttp 17932 14284 "GET /static/drf-yasg/style.css HTTP/1.1" 304 0
+INFO 2026-04-07 12:12:01,951 basehttp 17932 24180 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 304 0
+INFO 2026-04-07 12:12:01,953 basehttp 17932 24396 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 304 0
+INFO 2026-04-07 12:12:01,954 basehttp 17932 18456 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 304 0
+INFO 2026-04-07 12:12:01,955 basehttp 17932 22728 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 304 0
+INFO 2026-04-07 12:12:01,956 basehttp 17932 14284 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 304 0
+INFO 2026-04-07 12:12:01,959 basehttp 17932 16556 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 304 0
+WARNING 2026-04-07 12:12:02,402 base 17932 16556 view's TaskViewSet raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2053, in get_prep_value
+    return int(value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\contrib\auth\models.py", line 437, in __int__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Cannot cast AnonymousUser to int. Are you trying to use it in place of User?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\views.py", line 31, in get_queryset
+    queryset = Task.objects.filter(user=user)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1436, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1454, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1461, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ~~~~~~~~~~~~~~~~~^
+        child,
+        ^^^^^^
+    ...<6 lines>...
+        summarize=summarize,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+               ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+        "Field '%s' expected a number but got %r." % (self.name, value),
+    ) from e
+TypeError: Field 'id' expected a number but got <django.contrib.auth.models.AnonymousUser object at 0x000002AFB9310F50>.
+INFO 2026-04-07 12:12:02,414 basehttp 17932 14284 "GET /static/drf-yasg/swagger-ui-dist/favicon-32x32.png HTTP/1.1" 304 0
+WARNING 2026-04-07 12:12:02,433 base 17932 16556 view's TaskViewSet raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2053, in get_prep_value
+    return int(value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\contrib\auth\models.py", line 437, in __int__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Cannot cast AnonymousUser to int. Are you trying to use it in place of User?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\views.py", line 31, in get_queryset
+    queryset = Task.objects.filter(user=user)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1436, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1454, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1461, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ~~~~~~~~~~~~~~~~~^
+        child,
+        ^^^^^^
+    ...<6 lines>...
+        summarize=summarize,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+               ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+        "Field '%s' expected a number but got %r." % (self.name, value),
+    ) from e
+TypeError: Field 'id' expected a number but got <django.contrib.auth.models.AnonymousUser object at 0x000002AFB9310F50>.
+WARNING 2026-04-07 12:12:02,439 base 17932 16556 view's TaskViewSet raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2053, in get_prep_value
+    return int(value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\contrib\auth\models.py", line 437, in __int__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Cannot cast AnonymousUser to int. Are you trying to use it in place of User?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\views.py", line 31, in get_queryset
+    queryset = Task.objects.filter(user=user)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1436, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1454, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1461, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ~~~~~~~~~~~~~~~~~^
+        child,
+        ^^^^^^
+    ...<6 lines>...
+        summarize=summarize,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+               ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+        "Field '%s' expected a number but got %r." % (self.name, value),
+    ) from e
+TypeError: Field 'id' expected a number but got <django.contrib.auth.models.AnonymousUser object at 0x000002AFB9310F50>.
+WARNING 2026-04-07 12:12:02,445 base 17932 16556 view's TaskViewSet raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2053, in get_prep_value
+    return int(value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\contrib\auth\models.py", line 437, in __int__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Cannot cast AnonymousUser to int. Are you trying to use it in place of User?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\views.py", line 31, in get_queryset
+    queryset = Task.objects.filter(user=user)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1436, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1454, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1461, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ~~~~~~~~~~~~~~~~~^
+        child,
+        ^^^^^^
+    ...<6 lines>...
+        summarize=summarize,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+               ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+        "Field '%s' expected a number but got %r." % (self.name, value),
+    ) from e
+TypeError: Field 'id' expected a number but got <django.contrib.auth.models.AnonymousUser object at 0x000002AFB9310F50>.
+WARNING 2026-04-07 12:12:02,452 base 17932 16556 view's TaskViewSet raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2053, in get_prep_value
+    return int(value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\contrib\auth\models.py", line 437, in __int__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Cannot cast AnonymousUser to int. Are you trying to use it in place of User?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\views.py", line 31, in get_queryset
+    queryset = Task.objects.filter(user=user)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1436, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1454, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1461, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ~~~~~~~~~~~~~~~~~^
+        child,
+        ^^^^^^
+    ...<6 lines>...
+        summarize=summarize,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+               ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+        "Field '%s' expected a number but got %r." % (self.name, value),
+    ) from e
+TypeError: Field 'id' expected a number but got <django.contrib.auth.models.AnonymousUser object at 0x000002AFB9310F50>.
+WARNING 2026-04-07 12:12:02,461 base 17932 16556 view's TaskViewSet raised exception during schema generation; use `getattr(self, 'swagger_fake_view', False)` to detect and short-circuit this
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2053, in get_prep_value
+    return int(value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\contrib\auth\models.py", line 437, in __int__
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Cannot cast AnonymousUser to int. Are you trying to use it in place of User?
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\drf_yasg\inspectors\base.py", line 42, in call_view_method
+    return view_method()
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\views.py", line 31, in get_queryset
+    queryset = Task.objects.filter(user=user)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1436, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1454, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\query.py", line 1461, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+                                 ~~~~~~~~~~~~~~~~~^
+        child,
+        ^^^^^^
+    ...<6 lines>...
+        summarize=summarize,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\sql\query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+               ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\venv\Lib\site-packages\django\db\models\fields\__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+        "Field '%s' expected a number but got %r." % (self.name, value),
+    ) from e
+TypeError: Field 'id' expected a number but got <django.contrib.auth.models.AnonymousUser object at 0x000002AFB9310F50>.
+INFO 2026-04-07 12:12:02,495 basehttp 17932 16556 "GET /api/docs/?format=openapi HTTP/1.1" 200 8209
+INFO 2026-04-07 12:14:50,254 autoreload 17932 19144 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\task_management_backend\urls.py changed, reloading.
+INFO 2026-04-07 12:14:51,667 autoreload 13200 19908 Watching for file changes with StatReloader
+INFO 2026-04-07 12:14:53,401 autoreload 13200 19908 C:\Users\alber\Desktop\ALBERT\Task_Management_Project\task_management_backend\tasks\urls.py changed, reloading.
+INFO 2026-04-07 12:14:54,415 autoreload 13576 24460 Watching for file changes with StatReloader
